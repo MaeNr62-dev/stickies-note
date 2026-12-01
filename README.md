@@ -1,6 +1,8 @@
 # 📌 Stickies Note
 
-> Une application de pense-bêtes de bureau élégante, légère et persistante pour Windows, inspirée des célèbres Stickies de macOS.
+> Une application de pense-bêtes de bureau élégante, légère et persistante pour Windows, inspirée des célèbres Stickies de microsoft nomée pense bête.
+
+> Cette appli n'est pas très gourmand et aussi est compatibles avec d'anciennes versions de windows
 
 <div align="center">
 
