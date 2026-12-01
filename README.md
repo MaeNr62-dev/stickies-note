@@ -4,8 +4,8 @@
 
 <div align="center">
 
-[![Télécharger x64](https://img.shields.io/badge/Télécharger-v1.0.0%20(x64)-blue?style=for-the-badge&logo=windows)](https://github.com/VOTRE_PSEUDO/VOTRE_REPO/releases/latest/download/Stickies.Note.Setup.1.0.0.exe)
-[![Télécharger x86](https://img.shields.io/badge/Télécharger-v1.0.0%20(x86%20/%20ia32)-orange?style=for-the-badge&logo=windows)](https://github.com/VOTRE_PSEUDO/VOTRE_REPO/releases/latest/download/Stickies.Note.Portable.1.0.0.exe)
+[![Télécharger x64](https://img.shields.io/badge/Télécharger-v1.1.0%20(x64)-blue?style=for-the-badge&logo=windows)](https://github.com/MaeNr62-dev/stickies-note/releases/latest/download/Stickies.Note.Setup.1.1.0.exe)
+[![Télécharger x86 (Portable)](https://img.shields.io/badge/Télécharger-v1.1.0%20(x86%20/%20ia32)-orange?style=for-the-badge&logo=windows)](https://github.com/MaeNr62-dev/stickies-note/releases/latest/download/Stickies.Note.Portable.1.1.0.exe)
 [![Linktree](https://img.shields.io/badge/Linktree-Me%20suivre-green?style=for-the-badge&logo=linktree)](https://linktr.ee/mae.nr62)
 
 </div>
