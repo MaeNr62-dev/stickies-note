@@ -54,7 +54,7 @@ Si vous souhaitez cloner le dépôt et lancer le projet en mode développement :
 
 ```bash
 # Cloner le projet
-git clone [https://github.com/VOTRE_PSEUDO/VOTRE_REPO.git](https://github.com/VOTRE_PSEUDO/VOTRE_REPO.git)
+git clone [https://github.com/MaeNr62-dev/stickies-note.git](https://github.com/MaeNr62-dev/stickies-note.git)
 
 # Aller dans le dossier
 cd mac-stickies-win
